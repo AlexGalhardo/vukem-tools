@@ -3,13 +3,13 @@ module github.com/AlexGalhardo/vukem-tools
 go 1.27.4
 
 require (
-	github.com/AlexGalhardo/vukem v0.48.0
+	github.com/AlexGalhardo/vukem v0.49.0
 	github.com/AlexGalhardo/vukem/drivers/otel v0.4.6
 	github.com/AlexGalhardo/vukem/drivers/postgres v0.7.2
 	github.com/AlexGalhardo/vukem/drivers/s3 v0.4.4
 	github.com/gabriel-vasile/mimetype v1.4.16
 	github.com/google/go-cmp v0.7.0
-	github.com/prometheus/client_golang v1.24.1
+	github.com/prometheus/client_golang v1.25.0
 	github.com/wailsapp/wails/v3 v3.1.0
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/exporters/prometheus v0.69.0
